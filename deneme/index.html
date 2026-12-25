@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+<meta name="robots" content="noindex">
+<script>/* Deneme sürümü: kayıtları asıl oyundan ayrı tutar */
+for (const f of ['getItem','setItem','removeItem']) { const o = Storage.prototype[f]; Storage.prototype[f] = function (k, ...a) { return o.call(this, 'deneme-' + k, ...a); }; }</script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DENEME · Habitat Simülasyonu</title>
+    <script type="module" crossorigin src="./assets/index-DD6XqWSR.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DC033a_P.css">
+  </head>
+  <body>
+    <div id="app"></div>
+    <header id="hud"></header>
+    <aside id="menu"></aside>
+    <aside id="todo" hidden></aside>
+    <aside id="minimap" hidden></aside>
+    <nav id="tools"></nav>
+    <footer id="footer"></footer>
+    <div id="modal" hidden></div>
+    <div id="intro" hidden></div>
+    <div id="music"></div>
+    <div id="toast"></div>
+    <div id="update" role="status" hidden></div>
+    <div id="done-card"></div>
+    <div id="rotate"><div>↻</div><b>Telefonu yan çevir</b><small>Oyun yatay ekranda oynanır.</small></div>
+    <div id="loading" hidden>Modeller yükleniyor…</div>
+  </body>
+</html>
